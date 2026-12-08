@@ -22,8 +22,7 @@ Python · Go · Java · Bash · JavaScript · PHP
 
 ## Certifications
 
-CKA · CKAD · RHCE · RHCSA · Red Hat OpenShift Administrator · AWS Solutions Architect · Prometheus Certified Associate · Azure Fundamentals
-
+CKA · CKAD · RHCE · RHCSA · Red Hat OpenShift Administrator · AWS Solutions Architect · Prometheus Certified Associate 
 ## Contact
 
 [LinkedIn](https://linkedin.com/in/med-yosri-barhoumi)
